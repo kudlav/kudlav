@@ -29,7 +29,7 @@ jobs:
       - uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: top-langs
-          options: username=kudlav&hide_border=true&theme=transparent&layout=compact&hide=tex,css
+          options: username=kudlav&hide_border=true&theme=transparent&layout=compact&hide=tex,css,html
           path: profile/top-langs.svg
           core_version: 2.3.1
           fail_on_error: "true"
